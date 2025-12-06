@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Restablecer contraseña</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Restablecer contraseña</h1>
+
+    <form id="resetForm">
+      <label>Nueva contraseña
+        <input name="newPassword" type="password" minlength="8" required />
+      </label>
+      <button type="submit">Actualizar contraseña</button>
+    </form>
+
+    <p id="msg"></p>
+
+    <div class="actions">
+      <a href="index.html"><button type="button">Volver al inicio</button></a>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

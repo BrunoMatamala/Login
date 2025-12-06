@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Crear nueva cuenta</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Crear nueva cuenta</h1>
+
+    <form id="registerForm">
+      <label>Usuario
+        <input name="username" required />
+      </label>
+      <label>Correo electrónico
+        <input name="email" type="email" required />
+      </label>
+      <label>Contraseña
+        <input name="password" type="password" minlength="8" required />
+      </label>
+      <button type="submit">Registrarme</button>
+    </form>
+
+    <div class="actions">
+      <a href="index.html"><button type="button">Volver al inicio</button></a>
+    </div>
+
+    <div id="msg"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
